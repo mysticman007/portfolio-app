@@ -530,6 +530,11 @@
     color: var(--tertiary-color);
     background-color: var(--primary-color);
   }
+  
+  .hire-me-button:hover {
+    background-color: var(--buttonColor);
+    transition: all 0.3s ease-in-out;
+  }
 
   .photo {
     width: 100%;
